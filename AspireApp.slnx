@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/ApiService/">
+    <Project Path="src\ApiService\ApiService.csproj" />
+  </Folder>
+  <Folder Name="/src/AppHost/">
+    <Project Path="src\AppHost\AppHost.csproj" />
+  </Folder>
+  <Folder Name="/src/ServiceDefaults/">
+    <Project Path="src\ServiceDefaults\ServiceDefaults.csproj" />
+  </Folder>
+  <Folder Name="/src/Web/">
+    <Project Path="src\Web\Web.csproj" />
+  </Folder>
+</Solution>
